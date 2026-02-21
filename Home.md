@@ -6,7 +6,7 @@
 [![Groq](https://img.shields.io/badge/Groq-Fast%20LLM-informational?logo=lightning&logoColor=white)](https://groq.com/)
 [![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Generation-orange)](https://en.wikipedia.org/wiki/Retrieval-augmented_generation)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/property-consulting-ai?style=social)](https://github.com/YOUR_USERNAME/property-consulting-ai)
+[![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/property-consulting-ai?style=social)](https://github.com/shaanMS/properTy.ai)
 
 A smart AI agent that helps users with property buying/selling/renting queries by retrieving relevant information from documents (PDFs, text files, scraped real-estate data) and generating accurate, context-aware answers using **Groq's ultra-fast LLM inference**.
 
