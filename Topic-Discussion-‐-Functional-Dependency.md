@@ -1,4 +1,3 @@
-Bahut badhiya! Ab hum **Functional Dependency (FD)** - jo database normalization ki foundation hai - ko ek attractive aur easy-to-understand Markdown document mein convert karte hain.
 
 ---
 
