@@ -1010,26 +1010,6 @@ CREATE INDEX idx_order_items_product ON order_items(product_id);
 | **Privacy** | Low | High | 🏆 Surrogate |
 | **Stability** | Low | High | 🏆 Surrogate |
 
-> **अंतिम फैसला:** Primary Key हमेशा Surrogate rakho, Natural Keys ko UNIQUE constraints se enforce karo! यही best practice hai industry mein. 🏆
+> **:** Primary Key हमेशा Surrogate rakho, Natural Keys ko UNIQUE constraints se enforce karo! यही best practice hai industry mein. 🏆
 
 ---
-
-## 🔜 Next Up: Indexing aur Performance Optimization
-
-अब keys समझ आ गईं, अगला step है **Indexing** - kaise aur fast karein queries ko! 🚀
-
-### Indexing Preview:
-```sql
--- Different types of indexes in PostgreSQL
-CREATE INDEX idx_users_email ON users(email);                    -- B-tree
-CREATE INDEX idx_products_description ON products USING gin(to_tsvector('english', description));  -- GIN for full-text
-CREATE INDEX idx_orders_date ON orders(order_date DESC);         -- Descending index
-CREATE INDEX idx_users_email_lower ON users(LOWER(email));       -- Functional index
-CREATE UNIQUE INDEX idx_users_email_unique ON users(email);      -- Unique index
-```
-
----
-
-*क्या आपको Indexing के बारे में detail में जानना है?* 😊
-
-> **Pro Tip:** Ye poora document GitHub Wiki par render karne ke liye perfect hai. Saare Mermaid diagrams ab sahi se render honge! 🎉
