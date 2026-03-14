@@ -1,6 +1,3 @@
-Bahut accha! Aap chahte ho ki **Normalization** ko **bilkul zero se leke professional level tak** samjhaaya jaaye, bilkul **asaan bhasha mein, examples ke saath, diagrams ke saath, aur production-ready best practices ke saath**.
-
-Main ye poori guide **Markdown** mein bana raha hoon, jisme **Mermaid diagrams** bhi honge taaki concepts visually clear ho jaayein.
 
 ---
 
